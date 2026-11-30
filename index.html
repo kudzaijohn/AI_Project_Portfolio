@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kudzai John Muzariri | AI &amp; ML Portfolio</title>
+  <meta name="description" content="Portfolio of Kudzai John Muzariri, BS AI &amp; ML student at Marwadi University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top">KJM</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="kicker">BS AI &amp; ML, Marwadi University</p>
+        <h1>Kudzai John Muzariri</h1>
+        <p class="lead">I build machine learning models that turn survey data into answers. Right now I am studying how social media use affects people's lives.</p>
+        <p class="actions">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </p>
+      </div>
+
+      <aside class="demo" aria-labelledby="demo-title">
+        <h2 id="demo-title">Overall_Impact classes</h2>
+        <p class="demo-note">Pick a class to see how the project labels each respondent.</p>
+        <div class="chips" role="tablist" aria-label="Impact class">
+          <button role="tab" aria-selected="true" data-class="beneficial">Beneficial</button>
+          <button role="tab" aria-selected="false" data-class="neutral">Neutral</button>
+          <button role="tab" aria-selected="false" data-class="negative">Negative</button>
+        </div>
+        <div class="readout" id="readout" aria-live="polite">
+          <strong id="readout-title">Beneficial</strong>
+          <span id="readout-text">Social media adds value: learning, connection, or opportunity outweigh the downsides.</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="projects" class="block">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card featured">
+          <h3>Social Media Impact on Life</h3>
+          <p>A classification project that predicts a person's <code>Overall_Impact</code> (Beneficial, Neutral or Negative) from survey data on social media use. Built and run in Google Colab.</p>
+          <ul class="tags">
+            <li>Python</li><li>Classification</li><li>Google Colab</li>
+          </ul>
+          <!-- EDIT: replace # with your GitHub repo or Colab link -->
+          <a class="link" href="#" target="_blank" rel="noopener">View notebook</a>
+        </article>
+
+        <article class="card">
+          <h3>Portfolio website</h3>
+          <p>This responsive site, written in HTML5, CSS3 and JavaScript, tracked with Git and hosted on GitHub Pages.</p>
+          <ul class="tags">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Git</li>
+          </ul>
+          <!-- EDIT: replace # with your repository URL -->
+          <a class="link" href="#" target="_blank" rel="noopener">View repository</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="block">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Machine learning</h3>
+          <p>Data cleaning, feature encoding, classification, model evaluation</p>
+        </div>
+        <div>
+          <h3>Programming</h3>
+          <p>Python, HTML5, CSS3, JavaScript</p>
+        </div>
+        <div>
+          <h3>Tools</h3>
+          <p>Google Colab, Git, GitHub, VS Code</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="block contact">
+      <h2>Contact</h2>
+      <p>Open to internships, collaborations and project feedback.</p>
+      <ul class="contact-list">
+        <!-- EDIT: put your real email, GitHub and LinkedIn below -->
+        <li><a href="mailto:your.email@example.com">your.email@example.com</a></li>
+        <li><a href="https://github.com/your-username" target="_blank" rel="noopener">github.com/your-username</a></li>
+        <li><a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">linkedin.com/in/your-profile</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year">2026</span> Kudzai John Muzariri. Marwadi University, Dept. of AI, ML &amp; DS.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
